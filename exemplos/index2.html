@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Aula de HTML
+    </title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: rgb(190, 140, 243);
+        }
+    </style>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <!-- Títulos -->
+    <h1 id="titulo">titulo 1</h1>
+    <h2 class="titulo">Título 2</h2>
+    <h3>Título 3</h3>
+    <h4 class="titulo">Título 4</h4>
+    <h5>Título 5</h5>
+
+    <!-- parágrafo -->
+    <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis corrupti officia et veniam quis eveniet
+        id<br>
+        animi aperiam porro sapiente quasi, minus laudantium! Omnis amet ratione eligendi labore recusandae sunt?
+    </p>
+    <hr>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Similique qui consectetur nesciunt modi,<br>
+        laboriosam dolore velit voluptas consequuntur enim ab, fuga, assumenda sapiente cumque facere maxime.<br>
+        Error optio debitis suscipit?
+
+    </p>
+    <pre>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis corrupti officia et veniam quis eveniet id
+
+        Lorem ipsum, <b>dolor</b> sit amet consectetur adipisicing elit. Officiis corrupti officia et veniam quis eveniet id
+
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis corrupti officia et veniam quis eveniet id
+    </pre>
+
+    <!-- tags de formatação (estilização)-->
+    <b>texto em negrito</b>
+    <br>
+    <strong>Texto importante</strong>
+    <br>
+    <i>Texto em itálico</i>
+    <br>
+    <em>Texto ênfase</em>
+    <br>
+    <marc>Texto marcado</marc>
+    <br>
+    <small>Texto pequeno</small>
+    <br>
+    <del>Texto riscado</del>
+    <br>
+    <ins>texto sublinhado (inserido)</ins>
+    <br>
+    H<sub>2</sub>
+    25<sup>2</sup>
+    <br>
+
+    <!-- Link -->
+    <a href="https://www.google.com"></a>
+    abrir o google na mesma aba
+    <br>
+    <a href="https://www.google.com" target="_blank">
+        Abrir o google em uma nova aba
+    </a>
+    <br>
+    <a href="mailto:emaildestino@email.com">
+        enviar email
+    </a>
+    <br>
+    <a href="tell:14910047890">
+        telefonar
+    </a>
+    <br><br>
+    <!-- Imagem -->
+    <img src="imagem flor.jpg" width="300" heigth="200" alt="Texto alternativo">
+
+    <!-- Listas -->
+    <p>Bebidas disponíveis no projeto: </p>
+    <!--Lista não ordenada -->
+    <ul type="square">
+        <li>Café</li>
+        <li>Chá</li>
+        <li>Água</li>
+    </ul>
+
+    <p>Atividades diárias</p>
+    <!--Lista ordenada-->
+    <ol type="1">
+        <li>Acordar</li>
+        <li>Estudar</li>
+        <li>Alimentar-se</li>
+    </ol>
+    <!-- Lista descritiva -->
+    <dl>
+        <dt>Café</dt>
+        <dd>- com açucar e sem açucar</dd>
+        <dt>Chá</dt>
+        <dd>- com açucar e sem açucar</dd>
+        <dt>Água</dt>
+        <dd>- gelada e sem gelo</dd>
+    </dl>
+
+    <!-- Tabelas -->
+    <table>
+        <tr>
+            <th>Cidade</th>
+            <th>Qntd de alunos</th>
+            <th>Homens</th>
+            <th>Mulheres</th>
+        </tr>
+        <tr>
+            <td>Barra Bonita</td>
+            <td>13</td>
+            <td>8</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Igaraçu do Tietê</td>
+            <td>7</td>
+            <td>6</td>
+            <td>1</td>
+        </tr>
+    </table>
+
+    <!-- Container:
+        div
+        header
+        main
+        aside
+        nav
+    -->
+
+    <!-- Mídias -->
+    <audio controls autoplay>
+        <source src="Mr. Big - Shine (MV).mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <video width="320" heidth="288" controls>
+        <source src="partoba1.mp4" type="video/mp4">
+    </video>
+
+    <br><br>
+    <!-- Formulário -->
+    <form method="post" action="">
+        <!-- Campo de texto -->
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+        <br>
+        <!-- Campo de email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <br>
+        <!-- Campo de senha -->
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" required>
+        <br>
+        <br>
+        <!-- Campo de número -->
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" required>
+        <br>
+        <br>
+        <!-- Campo de data-->
+        <label for="data">Data de nascimento:</label>
+        <input type="date" id="data" required>
+        <br>
+        <!-- Campo de data e hora-->
+        <label for="dataHora">Data de consulta:</label>
+        <input type="datetime-local" id="dataHora" required>
+        <br>
+        <!-- Campo de seleção -->
+        <label for="Pais">País:</label>
+        <select id="pais">
+            <option value="br">Brasil</option>
+            <option value="eua">EStados Unidos</option>
+            <option value="pt">Portugal</option>
+        </select>
+
+        <!-- Checkbox (opcional) -->
+        <div>
+            <input type="checkbox" id="newslatter" value="sim">
+            <label for="newsletter">Deseja receber newsletter?</label>
+        </div>
+
+        <!-- Rádio -->
+        <div>
+            <label>Informe seu sexo:</label><br>
+            <div>
+                <input type="radio" name="gênero" id="masculino">
+                <label for="masculino">Masculino</label>
+            </div>
+            <div>
+                <input type="radio" name="gênero" id="feminino">
+                <label for="feminino">Feminino</label>
+            </div>
+            <div>
+                <input type="radio" name="genero" id="naoInformado" checked>
+                <label for="naoInformado">Não Informar</label>
+            </div>
+        </div>
+        <br>
+
+        <!-- Campo de Upload -->
+        <label for="arquivo">Arquivo:</label>
+        <input type="file" id="arquivo" accept=".jpg,.png">
+        <br>
+
+        <!-- Campo de Cor -->
+        <label for="cor">Cor:</label>
+        <input type="color" id="cor">
+        <br>
+
+        <!-- Muito texto - Área de texto -->
+        <label for="muitoTexto">Comentário</label>
+        <textarea id="muitoTexto" rows="5" cols="80"></textarea>
+
+        <!-- Botões -->
+        <input type="reset" value="Limpar o Formulário">
+        <input type="submit" value="Enviar Dados">
+    </form>
+
+    <br><br>
+</body>
+
+</html>

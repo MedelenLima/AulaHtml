@@ -1,0 +1,59 @@
+/* Seletor universal */
+*{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+body{
+    background-color: rgb(194, 141, 255);
+    color: rgb(8, 0, 41);
+}
+
+/* seletor por elemento */
+label {
+    font-size: 18px;
+}
+
+/* seletor por classe */
+.titulo{
+    font-size: 24px;
+    color: rgb(170, 14, 191);
+    text-align: center;
+}
+
+/* Seletor por ID (identificação) */
+#titulo {
+    font-size: 32px;
+    color: rgb(119, 0, 255);
+    text-align: end;
+}
+
+/* Seletor por atributo */
+input[type="text"] {
+    border: 2px dashed #000000;
+    border-radius: 10px;
+    background-color: rgb(194, 141, 255);
+    color: aliceblue;
+}
+
+/* Seletor descedente */
+div label {
+    color: blue;
+}
+
+/* Seletor de peseudo-class */
+a {
+    color: blueviolet;
+    text-decoration: none;
+    cursor:pointer;
+}
+
+a:hover {
+    text-decoration:underline;
+}
+
+/* PROPRIEDADES DO CSS PRINCIPAIS */
+/* Cores e Fundos */
+.elemento {
+    color:darkred; 
+    /* cor do texto */
+}

@@ -1,0 +1,4 @@
+git config --global user.name MedelenLima
+git config --global user.email medelenvictoria7@gmail.com
+
+Abrir o terminal Ctrl + '
